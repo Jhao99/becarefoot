@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="zh-MY">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>找不到页面 · Page not found — becarefoot</title>
+  <meta name="robots" content="noindex" />
+  <link href="https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,400;0,500;0,600;1,400&family=Nunito+Sans:wght@300;400;500;600&family=LXGW+WenKai+TC:wght@400;700&display=swap" rel="stylesheet" />
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    :root { --cream:#f7f2ea; --bark:#6b4f35; --moss:#4a5e45; --gold:#b8975a; --dark:#1e1a14; --muted:#7a6e60; --white:#fff; }
+    body { background:var(--cream); font-family:'Nunito Sans','LXGW WenKai TC',sans-serif; color:var(--dark); min-height:100vh; display:flex; align-items:center; justify-content:center; padding:24px; }
+    .card { background:var(--white); max-width:520px; width:100%; border-radius:12px; padding:56px 48px; text-align:center; box-shadow:0 20px 60px rgba(30,26,20,0.1); animation:rise 0.6s ease; }
+    @keyframes rise { from{opacity:0;transform:translateY(20px);}to{opacity:1;transform:translateY(0);} }
+    .code { font-family:'Lora',serif; font-size:64px; color:var(--gold); line-height:1; margin-bottom:20px; }
+    .check { width:80px; height:80px; background:var(--moss); border-radius:50%; display:flex; align-items:center; justify-content:center; margin:0 auto 28px; animation:pop 0.5s 0.3s both; }
+    @keyframes pop { from{transform:scale(0);}to{transform:scale(1);} }
+    .check svg { width:40px; height:40px; stroke:var(--cream); fill:none; stroke-width:3; }
+    h1 { font-family:'Lora','LXGW WenKai TC',serif; font-weight:600; font-size:30px; color:var(--bark); margin-bottom:14px; }
+    p { color:var(--muted); font-size:15px; line-height:1.7; margin-bottom:12px; }
+    .logo { font-family:'Lora',serif; font-size:22px; font-weight:400; letter-spacing:0.08em; color:var(--bark); margin-bottom:36px; }
+    .logo em { font-style:italic; color:var(--moss); }
+    .btn { display:inline-block; background:var(--bark); color:var(--cream); padding:15px 36px; border-radius:4px; text-decoration:none; font-size:13px; letter-spacing:0.1em; text-transform:uppercase; margin-top:24px; transition:background 0.2s; }
+    .btn:hover { background:var(--moss); }
+    .wa-link { display:block; margin-top:20px; color:var(--moss); font-size:14px; text-decoration:none; border-bottom:1px solid var(--gold); width:fit-content; margin-left:auto; margin-right:auto; padding-bottom:2px; }
+  </style>
+</head>
+<body>
+  <div class="card">
+    <div class="logo">be<em>care</em>foot</div>
+    <div class="code">404</div>
+    <h1>找不到这个页面 🌿</h1>
+    <p>你要找的页面不存在或已被移除。</p>
+    <p style="font-size:13px;color:var(--gold);">Sorry, the page you're looking for doesn't exist or has moved.</p>
+    <a href="/" class="btn">返回主页 · Back to Home</a>
+    <a href="/#products" class="wa-link">浏览产品 · See our products →</a>
+  </div>
+</body>
+</html>
